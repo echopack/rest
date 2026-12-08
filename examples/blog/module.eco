@@ -20,10 +20,10 @@
 #[depends: "../.."]
 #[depends: "../../../carbon"]
 #[depends: "../../../container"]
-#[requires: "echopack/hydrahon" { version: "^0.1", source: git "https://github.com/echopack/hydrahon" }]
-#[requires: "echopack/calendar" { version: "^0.1", source: git "https://github.com/echopack/calendar" }]
-#[requires: "echolang/libjson" { version: "^0.3", source: git "https://github.com/echolang/libjson" }]
-#[requires: "echolang/libhttp" { version: "^0.2", source: git "https://github.com/echolang/libhttp" }]
+#[requires: "echopack/hydrahon" { version: "^0.1" }]
+#[requires: "echopack/calendar" { version: "^0.1" }]
+#[requires: "echolang/libjson" { version: "^0.3" }]
+#[requires: "echolang/libhttp" { version: "^0.2" }]
 
 #[sources: "src/**/*.eco"]
 

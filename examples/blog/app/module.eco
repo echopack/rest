@@ -10,8 +10,8 @@
 
 #[depends: ".."]
 #[depends: "../../../../carbon/drivers/mysql"]
-#[requires: "echopack/hydrahon" { version: "^0.1", source: git "https://github.com/echopack/hydrahon" }]
-#[requires: "echolang/libhttp" { version: "^0.2", source: git "https://github.com/echolang/libhttp" }]
+#[requires: "echopack/hydrahon" { version: "^0.1" }]
+#[requires: "echolang/libhttp" { version: "^0.2" }]
 // TEMPORARY: the local checkout, as carbon-mysql has it; then
 // back to #[requires: "echolang/libmysql" { version: "^0.1.2", source: git "https://github.com/echolang/libmysql" }]
 #[depends: "../../../../libmysql"]
