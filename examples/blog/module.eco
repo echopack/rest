@@ -23,7 +23,7 @@
 #[requires: "echopack/hydrahon" { version: "^0.1" }]
 #[requires: "echopack/calendar" { version: "^0.1" }]
 #[requires: "echolang/libjson" { version: "^0.3" }]
-#[requires: "echolang/libhttp" { version: "^0.2" }]
+#[requires: "echolang/libhttp" { version: "^0.3" }]
 
 #[sources: "src/**/*.eco"]
 

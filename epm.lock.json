@@ -2,6 +2,23 @@
   "lockVersion": 3,
   "packages": [
     {
+      "name": "echolang/libjson",
+      "version": "0.3.0",
+      "source": {
+        "kind": "repository",
+        "name": "pack",
+        "url": "https://pack.echoc.dev"
+      },
+      "rev": "5d646d796c5ba5c60670231d80ec0f151a7598c6",
+      "sha256": "91bdc6d0a553efc11e46ff1dee29916367679ebb5f3d425b7e317ccf7407ff31",
+      "dist": {
+        "url": "https://pack.echoc.dev/dl/echolang/libjson/0.3.0",
+        "sha256": "5b09e6f567c0060cad9bc105dc5f3504f46da6245d0275b6bfefa946f80240df",
+        "path": ""
+      },
+      "requires": []
+    },
+    {
       "name": "echopack/calendar",
       "version": "0.1.2",
       "source": {
@@ -20,34 +37,17 @@
     },
     {
       "name": "echolang/libhttp",
-      "version": "0.2.11",
-      "source": {
-        "kind": "repository",
-        "name": "pack",
-        "url": "https://pack.echoc.dev"
-      },
-      "rev": "382feefc608d44a51b6fbee5c9560f86b64c9385",
-      "sha256": "55ae981ca262ea2cf8eeebe437907af386e35bdaba82e15c4f6518f7556fb932",
-      "dist": {
-        "url": "https://pack.echoc.dev/dl/echolang/libhttp/0.2.11",
-        "sha256": "b4994d7369908f946ae7daf6a013abef197a1b25b314ffeed2f4f2fe7bf16e4c",
-        "path": ""
-      },
-      "requires": []
-    },
-    {
-      "name": "echolang/libjson",
       "version": "0.3.0",
       "source": {
         "kind": "repository",
         "name": "pack",
         "url": "https://pack.echoc.dev"
       },
-      "rev": "5d646d796c5ba5c60670231d80ec0f151a7598c6",
-      "sha256": "91bdc6d0a553efc11e46ff1dee29916367679ebb5f3d425b7e317ccf7407ff31",
+      "rev": "34822987b1e8282eb0442d3f15c7eb123d608206",
+      "sha256": "5df04fe76e70e75748f8551f2296d8ea8a056a197ff8d1b44681d7ff50755876",
       "dist": {
-        "url": "https://pack.echoc.dev/dl/echolang/libjson/0.3.0",
-        "sha256": "5b09e6f567c0060cad9bc105dc5f3504f46da6245d0275b6bfefa946f80240df",
+        "url": "https://pack.echoc.dev/dl/echolang/libhttp/0.3.0",
+        "sha256": "c683ece94d289222d29996be92afde8ed7127a2e11dbddab76a119b03743c47e",
         "path": ""
       },
       "requires": []

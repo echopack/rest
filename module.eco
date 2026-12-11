@@ -25,7 +25,7 @@
 #[epm::description: "Resources, transformers and generated, format-agnostic encoding for Echo HTTP services"]
 
 #[requires: "echolang/libjson" { version: "^0.3" }]
-#[requires: "echolang/libhttp" { version: "^0.2" }]
+#[requires: "echolang/libhttp" { version: "^0.3" }]
 #[requires: "echopack/calendar" { version: "^0.1" }]
 
 #[sources: "src/**/*.eco"]
